@@ -1,7 +1,7 @@
 {
   "name": "wexample/symfony-remote-cftc",
   "description": "The Commitments of Traders of the CFTC as a symfony-remote: what the speculators, the hedgers and the small hold on each American future, each report dated by the moment it came out",
-  "version": "1.0.1",
+  "version": "2.0.0",
   "type": "library",
   "license": "MIT",
   "autoload": {
